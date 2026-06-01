@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+	<title></title>
+
+	<link rel="stylesheet" href="dist/reset.css">
+	<link rel="stylesheet" href="dist/reveal.css">
+	<link rel="stylesheet" href="dist/theme/scipo.css">
+
+	<!-- Theme used for syntax highlighted code -->
+	<link rel="stylesheet" href="plugin/highlight/monokai.css">
+<style>
+  .withbg{background-color:rgba(255,255,255,0.7);}
+  .reveal .slides section .highlight-red {color: #FF6666; }
+  .reveal .slides section .highlight-green {color: #66ff66; }
+  .reveal .slides section .highlight-blue {color: #3399ff; }
+
+  /* slide-level wrapper */
+  .table-slide {
+    font-size: 0.6em;    
+    line-height: 1.25;
+  }
+
+  /* scroll area so wide tables don't overflow */
+  .table-slide .table-scroll {
+    max-height: 60vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  /* clean table look */
+  .table-slide table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .table-slide th,
+  .table-slide td {
+    padding: 0.25em 0.4em;
+    text-align: right;
+
+    /* remove vertical lines */
+    border-left: none;
+    border-right: none;
+
+    /* subtle horizontal separators only */
+    border-top: none;
+    border-bottom: 1px solid #ccc;
+  }
+
+  /* header row slightly stronger line */
+  .table-slide thead th {
+    border-bottom: 2px solid #999;
+    text-align: left;
+  }
+
+  /* first column always left-aligned */
+  .table-slide th:first-child,
+  .table-slide td:first-child {
+    text-align: left;
+  }
+
+  /* only what the main deck needs for grid/card slides */
+  .grid {
+    display: grid;
+    gap: 24px;
+  }
+
+  .cols2 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cols3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cols4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .card {
+    background: rgba(255,255,255,0.85);
+    border: 1px solid #ddd;
+    border-radius: 18px;
+    padding: 0.7em;
+  }
+
+  .center {
+    text-align: center;
+  }
+
+  .mini {
+    font-size: 0.65em;
+  }
+
+  .tight li {
+    margin: 0.25em 0;
+  }
+
+    /* helper styles for governance + recommendation slides */
+  .kicker {
+    font-size: 0.42em;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #3399ff;
+    margin-bottom: 0.6em;
+  }
+
+  .flow {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0.5em;
+    margin-top: 0.8em;
+  }
+
+  .step {
+    flex: 1;
+    padding: 0.65em;
+    border: 1px solid #ccc;
+    border-radius: 0.45em;
+    background: rgba(255,255,255,0.78);
+  }
+
+  .step h3 {
+    margin-top: 0;
+    margin-bottom: 0.25em;
+  }
+
+  .arrow {
+    display: flex;
+    align-items: center;
+    font-size: 1em;
+    font-weight: bold;
+    color: #3399ff;
+  }
+
+  .quote {
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.25;
+  }
+
+  .source {
+    position: absolute;
+    bottom: 0.8em;
+    left: 1em;
+    font-size: 0.32em;
+    color: #777;
+  }
+
+  .grid {
+    display: grid;
+    gap: 0.7em;
+    margin-top: 0.8em;
+  }
+
+  .cols3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+	.cols5 {
+	  grid-template-columns: repeat(5, 1fr);
+	}
+  .card {
+    padding: 0.65em;
+    border: 1px solid #ccc;
+    border-radius: 0.45em;
+    background: rgba(255,255,255,0.78);
+  }
+
+  .card h3 {
+    margin-top: 0;
+    margin-bottom: 0.3em;
+  }
+
+  .mini {
+    font-size: 0.58em;
+  }
+
+  .tight li {
+    margin: 0.22em 0;
+  }
+</style>
+</head>
+<body>
+	<div class="reveal">
+		<div class="slides">
+				<section>
+				<div class="withbg">
+					<h4>76th Annual ICA Conference</h4>
+					<h3><b>Guidance over guidelines? <br><small>Unpacking the Uses and Concerns of Generative AI in Communication Science</small></b></h3>
+
+					<h4 style ="color:#333"><b>Justin Chun-ting Ho</b><br><small>National Yang Ming Chiao Tung University, Taiwan</small></h4>
+
+					<p><img src="nycu.png" width="33%" style="position: relative; top: 5px;">&nbsp;&nbsp;&nbsp;<img src="ascor.png" width="35%"><br><img src="vu.png" width="26%">&nbsp;&nbsp;&nbsp;<img src="uu.png" width="26%" style="position: relative; top: 5px;"></p>
+
+				</div>
+			</section>
+			<section>
+  <h2>Collaborators</h2>
+
+  <ul class="mini tight" style="columns:2; column-gap:48px; font-size:.6em;">
+    <li><b>Justin Chun-ting Ho</b> — National Yang Ming Chiao Tung University, Taiwan</li>
+    <li><b>Hannes Cools</b> — University of Amsterdam, the Netherlands</li>
+    <li><b>Joanna Strycharz</b> — University of Amsterdam, the Netherlands</li>
+    <li><b>A. Marthe Möller</b> — University of Amsterdam, the Netherlands</li>
+    <li><b>Zeph M. C. van Berlo</b> — University of Amsterdam, the Netherlands</li>
+    <li><b>Sjoerd Stolwijk</b> — Utrecht University, the Netherlands</li>
+    <li><b>Damian Trilling</b> — Vrije Universiteit Amsterdam, the Netherlands</li>
+    <li><b>Theo Araujo</b> — University of Amsterdam, the Netherlands</li>
+  </ul>
+</section>
+
+    <section>
+      <p>Do you use GenAI tools?</p>
+    </section>
+    <section>
+      <h3>How Do Communication Scholars Use GenAI?</h3>
+      <ul>
+        <li>Collected 14,590 emails from top-tier journals in communication (SSCI Top 100)</li>
+        <li>Survey: N = 1,138</li>
+        <li>Interviews: 4 sessions, 18 participants</li>
+      </ul>
+    </section>
+    <section>
+      <h3>Do you use GenAI tools in your research?</h3>
+      <img src="use_ai.png" width="90%">
+    </section>
+ <!--    <section>
+	    <section>
+	    	<img src="use_map.png" width="90%">
+	    </section>
+	    <section>
+    		<img src="use_region.png" width="90%">
+    	</section>
+    </section>
+    <section>
+      <h3>Observation 3: Regional Differences</h3>
+      <ul>
+        <li>Higher usage in Asia and Africa</li>
+        <li>Lower usage in Europe and the US</li>
+        <li>North American scholars are uniquely resistant toward GenAI tools</li>
+        <li class="fragment">Any idea why?</li>
+      </ul>
+    </section> -->
+    	<section data-background-image="polcom.png" data-background-size="contain">
+	    	<div class="withbg">“Unfortunately, we are seeing an increasing number of submissions that <span class="highlight-red">rely on
+        off-the-shelf LLM tools untethered from our field’s foundational concepts and theories</span>,
+        and a <span class="highlight-red">noticeable decline in validation efforts</span> in the use of machine learning classifiers.
+        As a journal and as a scholarly community we will need to grapple with <span class="highlight-red">undisciplined uses
+        of AI</span> and related tools while we lean into their possibilities for enhancing the scope and
+        creativity of our research.”</div>
+	    </section>
+
+
+
+    <section>
+      <h3>An Urgent Question:</h3>
+      <h2>How can we, as a field, use it better?</h2>
+      </ol>
+    </section>
+
+
+
+    <section>
+      <h2>Do scholars think GenAI is risky?</h2>
+    </section>
+    <section>
+      <h3>Do you think using GenAI tools is risky?</h3>
+      <img src="risk.png" width="90%">
+    </section>
+    <section>
+      <h3>Do you think using GenAI tools is benefitial?</h3>
+      <img src="benefit.png" width="90%">
+    </section>
+    <section>
+      <h3>Observation 1</h3>
+      <p>Users and non-users weigh the tradeoff differently</p>
+    </section>
+
+    <section>
+      <h2>Do scholars use GenAI properly?</h2>
+    </section>
+    <section>
+      <h3>Which research tasks are suitable for GenAI?</h3>
+            <img src="appropriate.png" width="90%">
+    </section>
+    <section>
+      <h3>Which tasks do you actually use GenAI for?</h3>
+            <img src="use.png" width="90%">
+    </section>
+    <section>
+      <h3>Observation 2</h3>
+      <p>Most people think most tasks are not suitable,<br>
+         but every task has at least some people using GenAI.</p>
+    </section>
+    <section>
+      <h2>What are the concerns?</h2>
+    </section>
+		<section>
+		  <h3>Recurring concerns from focus groups</h3>
+		  <div class="grid cols5">
+		    <div class="card risk"><h4>Environmental cost</h4><p class="mini">Water and electricity consumption of genAI systems</p></div>
+		    <div class="card risk"><h4>Bias & inaccuracy</h4><p class="mini">Hallucinations, partial instruction-following, and incomplete document use</p></div>
+		    <div class="card risk"><h4>Privacy leakage</h4><p class="mini">Sensitive data and peer-review manuscripts uploaded to external tools</p></div>
+		    <div class="card risk"><h4>AI Stigma</h4><p class="mini">Fear that AI-use disclosure may harm manuscript evaluation or professional reputation</p></div>
+		    <div class="card risk"><h4>Workload pressure</h4><p class="mini">Higher output expectations and mental-health concerns</p></div>
+		  </div>
+		</section>
+    <section>
+      <h3>Do you think you have enough support?</h3>
+            <img src="support.png" width="90%">
+    </section>
+    <section>
+      <h3>Do you think you have enough support?</h3>
+            <img src="support_region.png" width="70%">
+    </section>
+    <section>
+      <h3>Observation 3</h3>
+      <p>Universities encourage adoption, <br>but researchers often lack support.</p>
+    </section>
+    <section>
+      <h2>What can we do?</h2>
+    </section>
+    <section>
+					<section>
+					  <h3>Recommendations at the Macro, Meso, and Micro Levels</h3>
+				  <div class="grid cols3">
+				    <div class="card">
+				      <h4>Macro: Field-wide coordination</h4>
+				      <ul class="mini tight">
+				        <li><span class="highlight-red">Normalize AI disclosure</span></li>
+				        <li>Develop methodological standards</li>
+				        <li>Create living guidelines</li>
+				        <li><span class="highlight-red">Support equitable access</span></li>
+				      </ul>
+				    </div>
+
+				    <div class="card">
+				      <h4>Meso: Institutional support</h4>
+				      <ul class="mini tight">
+				        <li>Provide clear guidance for research use</li>
+				        <li>Designate AI or data stewards</li>
+				        <li>Offer secure, privacy-preserving infrastructure</li>
+				      </ul>
+				    </div>
+
+				    <div class="card">
+				      <h4>Micro: Individual reflection</h4>
+				      <ul class="mini tight">
+				        <li>Use AI as an assistant, not a delegate</li>
+				        <li>Validate outputs and check for bias</li>
+				        <li>Avoid uploading sensitive data</li>
+				        <li><span class="highlight-red">Reflect on whether AI adds real value</span></li>
+				      </ul>
+				    </div>
+					</section>
+						<section>
+							 <img src="tradeoff.png" width="70%">
+						</section>
+						<section>
+							 <img src="newer.png" width="60%">
+						</section>
+		</section>
+	<section>
+	  <h3>Five takeaways from our team’s international survey</h3>
+      <img src="qr.png" width="30%">
+	  <p style="word-break:break-all; color:#777">
+	    https://bit.ly/guidanceoverguideline
+	  </p>
+	</section>
+
+
+
+						<section>
+							<h2>Thank You!</h2>
+							<p>LinkedIn: justinchuntingho<br>Bluesky: @justinho.bsky.social<br>Github: justinchuntingho<br>Email: jcho@nycu.edu.tw</p>
+						</section>
+				</div>
+			</div>
+
+			<script src="dist/reveal.js"></script>
+			<script src="plugin/notes/notes.js"></script>
+			<script src="plugin/markdown/markdown.js"></script>
+			<script src="plugin/highlight/highlight.js"></script>
+			<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+				Reveal.initialize({
+					hash: true,
+					slideNumber: true,
+
+				// Learn about plugins: https://revealjs.com/plugins/
+					plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+				});
+			</script>
+		</body>
+		</html>
